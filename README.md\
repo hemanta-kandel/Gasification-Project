@@ -1,0 +1,39 @@
+# 🔬 Gasification Process Analysis
+
+**A data science project analyzing the gasification of waste to produce syngas.**
+
+## 💡 Concept
+
+This project analyzes a dataset on the gasification process to understand the relationships between process parameters (like temperature and catalyst ratio) and the production of valuable gases (like Hydrogen and Methane). The goal is to build a model that can predict gas yields based on these input parameters.
+
+## 📊 The Dataset
+
+This project uses the "Gasification Dataset" from Kaggle ([Link to the Kaggle Dataset](https://www.kaggle.com/datasets/techsash/waste-classification-data)).
+- **Rows:** 3,748
+- **Columns:** 14 columns including Temperature, Process Temperature, Agent Flow, Catalyst Ratio, Carbon Monoxide, Hydrogen, and Calorific Value.
+
+## 🛠️ Tech Stack
+
+- **Language:** Python 3
+- **Libraries:** Pandas, NumPy, Matplotlib
+
+## ✨ Features
+
+| Feature | Description |
+| :--- | :--- |
+| **Data Exploration** | Analyzes the dataset to find key summary statistics (mean, min, max) of all process parameters and gas yields. |
+| **Visualization** | Creates a pie chart to visualize the distribution of the average values of different process parameters. |
+
+## About my first project project pushing experience 👐 
+    
+    ** This is my very first Python project i have pushed into a github. This may not be the best, but it is my first project i could do mistakes just tell me no repeated mistakes next time. **
+
+## 📄 License
+
+This project is open-source and free to use for any purpose.
+
+## 👤 Author
+
+**Hemanta Kandel**
+- GitHub: [hemanta-kandel] [https://github.com/hemanta-kandel]
+
